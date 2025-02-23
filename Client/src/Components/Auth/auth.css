@@ -1,0 +1,188 @@
+/* 🌟 Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffedd5, #fdba74);
+  min-height: 100vh;  /* Changed from height to min-height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  overflow-x: hidden; /* Prevents horizontal scrolling issues */
+}
+
+/* 🌟 Auth Container (Form Background) */
+.auth-container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 420px;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.auth-container:hover {
+  transform: translateY(-2px);
+}
+
+/* 🌟 Form Styling */
+.auth-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #d97706;
+  margin-bottom: 10px;
+}
+
+/* 🌟 Input Fields */
+input {
+  padding: 12px 15px;
+  border: 2px solid #f59e0b;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  background: #fff7ed;
+}
+
+input:focus {
+  border-color: #ea580c;
+  outline: none;
+  box-shadow: 0 0 8px rgba(234, 88, 12, 0.3);
+}
+
+/* 🌟 Password Input with Toggle */
+.password-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-container input {
+  flex: 1;
+  padding-right: 45px;
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #ea580c;
+  transition: color 0.3s;
+}
+
+.password-toggle-btn:hover {
+  color: #c2410c;
+}
+
+/* 🌟 Buttons */
+button {
+  padding: 12px;
+  background: #ff7f00; /* Primary Orange */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background 0.3s ease-in-out, transform 0.2s;
+}
+
+button:hover {
+  background: #e67300; /* Darker Orange on Hover */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(230, 115, 0, 0.4);
+}
+
+/* 🌟 Toggle Form Button */
+.toggle-button {
+  margin-top: 15px;
+  background: none;
+  color: #ea580c;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.toggle-button:hover {
+  color: #c2410c;
+  transform: translateY(-1px);
+}
+
+/* 🌟 Forgot Password */
+.forgot-password {
+  font-size: 14px;
+  color: #ea580c;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+  color: #c2410c;
+}
+
+/* 🌟 Error & Success Messages */
+.message-container {
+  margin-top: 10px;
+}
+
+.error-message {
+  color: #dc2626;
+  font-size: 14px;
+  background: rgba(220, 38, 38, 0.1);
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.success-message {
+  color: #10b981;
+  font-size: 14px;
+  background: rgba(16, 185, 129, 0.1);
+  padding: 8px;
+  border-radius: 5px;
+}
+
+/* 🌟 Responsive Design */
+@media (max-width: 768px) {
+  .auth-container {
+      width: 90%;  /* Make it responsive */
+      max-width: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-container {
+      width: 100%;
+      padding: 30px;
+  }
+
+  h1 {
+      font-size: 20px;
+  }
+
+  button {
+      font-size: 14px;
+      padding: 10px;
+  }
+}
