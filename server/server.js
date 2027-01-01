@@ -8,6 +8,7 @@ const path = require('path');
 const userRouter = require('./Routes/UserRoute');
 const requireAuth = require('./Middleware/requireAuth');
 const DashboardRouter = require('./Routes/DashboardRoute');
+const ChatRoute = require('./Routes/ChatRoute');
 
 const app = express();
 
@@ -27,6 +28,7 @@ app.use('/dashboard', DashboardRouter);
 app.use(requireAuth);
 app.use(petRouter);
 app.use('/form', AdoptFormRoute);
+app.use('/chat', ChatRoute);
 
 mongoose.connect(process.env.mongooseURL)
     .then(() => {

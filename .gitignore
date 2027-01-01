@@ -1,0 +1,8 @@
+# Secrets stay on your computer
+.env
+.env.*
+!.env.example
+*-key.json
+*credentials*.json
+
+node_modules/

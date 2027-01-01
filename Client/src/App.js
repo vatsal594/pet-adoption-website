@@ -51,12 +51,15 @@ const App = () => {
     history = history.map(({ role, text }) => ({ role, parts: [{ text }] }));
     const requestOptions = {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${user?.token}`,
+      },
       body: JSON.stringify({ contents: history }),
     };
     try {
       const response = await fetch(
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyAPmBl06rzEFzYIeiMmkldMOR351OXM98Y",
+        "http://localhost:4000/chat",
         requestOptions
       );
       const data = await response.json();
@@ -66,6 +69,7 @@ const App = () => {
       updateHistory(apiresponse);
     } catch (error) {
       console.log(error);
+      updateHistory("Sorry, I can't reply right now.");
     }
   };
 
